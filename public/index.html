@@ -1,0 +1,54 @@
+<!doctype html>
+<html>
+<head>
+    <meta charset="utf-8">
+    <title>Rent Web Dashboard</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<h1>Rent Admin Panel</h1>
+
+<section>
+    <h2>1. Total Income</h2>
+    <button onclick="loadIncome()">Calculate Total Income</button>
+</section>
+
+<section>
+    <h2>2. Free Rooms Next Month</h2>
+    <button onclick="loadFreeRooms()">Show Free Rooms</button>
+</section>
+
+<section>
+    <h2>3. Create Index</h2>
+    <button onclick="createIndex()">Create Composite Index</button>
+</section>
+
+<section>
+    <h2>4. Add Feature to Room</h2>
+    <form onsubmit="addFeature(event)">
+        <input id="roomFeatureNo" type="number" placeholder="Room No" required>
+        <input id="roomFeatureValue" type="text" placeholder="Feature (wifi, parking...)" required>
+        <button type="submit">Add</button>
+    </form>
+</section>
+
+<section>
+    <h2>5. Create Agreement</h2>
+    <form onsubmit="createAgreement(event)">
+        <input id="agRoomNo" type="number" placeholder="Room No" required>
+        <input id="agRenterNo" type="number" placeholder="Renter No" required>
+        <input id="agStart" type="date" required>
+        <input id="agEnd" type="date" required>
+        <button type="submit">Create Agreement</button>
+    </form>
+</section>
+
+<hr>
+
+<h2>Output:</h2>
+<pre id="output"></pre>
+
+<script src="ui.js"></script>
+</body>
+</html>

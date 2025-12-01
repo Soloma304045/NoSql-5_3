@@ -1,0 +1,21 @@
+body {
+    font-family: Arial, sans-serif;
+    margin: 20px;
+}
+
+section {
+    margin-bottom: 20px;
+    padding: 10px;
+    border-left: 4px solid #ccc;
+}
+
+pre {
+    background: #f3f3f3;
+    padding: 15px;
+    overflow-x: auto;
+}
+
+input {
+    margin: 5px;
+    padding: 6px;
+}
